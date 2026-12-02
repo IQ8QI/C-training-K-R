@@ -1,0 +1,7 @@
+Normalna kompilacja
+gcc -Wall -Wextra -g
+
+Gdy nie kompiluje się poprawnie:
+gcc -Wall -Wextra -g -fsanitize=address
+gdb
+valgrind
