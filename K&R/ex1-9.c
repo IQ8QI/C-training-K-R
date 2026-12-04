@@ -4,7 +4,7 @@
 #define IN_SPACE 1
 
 /*
- * Program writes std input intu output.
+ * Program writes std input into output.
  * It skips multiple spaces if present.
  */
 int main(void)

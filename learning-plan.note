@@ -1,4 +1,4 @@
-W TRAKCIE - 1. Przerabiam teorię z książki K&R,
+1. Przerabiam teorię z książki K&R,
 	jednocześnie rozwiązauje zadania z końców działów.
 2. Gdy przeorbię rozdział o wskaźnikach w K&R
 	Czytam książkę Operating Systems: Three Easy Pieces (OSTEP)
@@ -10,26 +10,27 @@ W TRAKCIE - 1. Przerabiam teorię z książki K&R,
 		git grep, git log -S, git blame
 	Testowanie kernela w QEMU
 	Debugowanie - gdb, ftrace, printk, dmesg, breakpoint
-5. Czytam slajdy z kursu https://bootlin.com/training/kernel/
-6a. Robię kurs Linux Kernel Programming
-	teaching.os.rwth-aachen.de/LKP
-	+
-	https://github.com/linux-kernel-labs/linux?tab=readme-ov-file
-	**********albo**********
-6b. Uczę się z ksiązki Linux Kernel Programming, 2. wydanie Billimoria
+5a. Uczę się z ksiązki Linux Kernel Programming, 2. wydanie Billimoria
 	czytam teorię i robię zadania
-7. Rozwiązuje zadania z Eudyptula Challeng.
+		pomocniczo slajdy z kursu https://bootlin.com/training/kernel/
+	**********albo gorsza alternatywa**********
+	5b. Robię kurs Linux Kernel Programming
+		teaching.os.rwth-aachen.de/LKP
+		+
+		https://github.com/linux-kernel-labs/linux?tab=readme-ov-file
+		+
+		slajdy z kursu https://bootlin.com/training/kernel/
+6. Rozwiązuje zadania z Eudyptula Challeng.
 	https://scottjcrouch.github.io/eudyptula.html
-
+7. Robię pierwsze commity do drivers/staging
+	pomagam sobie z docs.kernel.org/driver-api
 	**********
 	Od tego momentu rozglądam się za aplikacją do Outreachy, GSoC albo LFX
 	LFX - https://mentorship.linuxfoundation.org/programs
 	GSoC - summerofcode.withgoogle.com
 	Outreachy - outreachy.org
 	**********
-8. Robię pierwsze commity do drivers/staging
-	pomagam sobie z docs.kernel.org/driver-api
-9. Dalej pracuję nad kernelem i szukam swojej specjalizacji w nim
+8. Dalej pracuję nad kernelem i szukam swojej specjalizacji w nim
 	rozwijam coś związanego ze sprzętem którego używam
 	błędy z syzbota albo ostrzeżenia z kernel test robot
 	recenzowanie cudzych patchy na listach dyskusyjnych podsystemów
@@ -39,8 +40,8 @@ W TRAKCIE - 1. Przerabiam teorię z książki K&R,
 	w tym czacie cały czas prowadzę archiwum swojej pracy
 						(do późiejszej aplikacji)
 	**********
-10a. Jakaś firma widzi że robię dobrą robotę i chce mnie zatrudnić.
+9a. Jakaś firma widzi że robię dobrą robotę i chce mnie zatrudnić.
 	Intel, Nvidia, Canonical, SUSE, RedHat...
 	**********albo**********
-10b. Ja aplikuje na stanowisko kernel developer i dostaję w tym pracę.
-11. Pracuje sobie i jestem zadowolony :)
+9b. Ja aplikuje na stanowisko kernel developer i dostaję w tym pracę.
+10. Pracuje sobie i jestem zadowolony :)
