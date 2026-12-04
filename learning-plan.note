@@ -1,42 +1,46 @@
-Mój plan
-1. Przerabiam teorię z książki K&R,
+W TRAKCIE - 1. Przerabiam teorię z książki K&R,
 	jednocześnie rozwiązauje zadania z końców działów.
-2. Robię własny 1 duży projekt w C.
-3. Czytam książkę Operating Systems: Three Easy Pieces (OSTEP)
-	rozwiązuje też zadania z tej książki.
+2. Gdy przeorbię rozdział o wskaźnikach w K&R
+	Czytam książkę Operating Systems: Three Easy Pieces (OSTEP)
+		rozwiązuje też zadania z tej książki.
+3. Gdy skończę K&R
+	Robię własny 1 duży projekt w C - 2 miesiące
 4. Warsztat pracy z kodem:
 	Nawigacja po drzewie przez clangd i elixir.bootlin.com,
 		git grep, git log -S, git blame
 	Testowanie kernela w QEMU
 	Debugowanie - gdb, ftrace, printk, dmesg, breakpoint
-5. Robię kurs https://bootlin.com/training/kernel/
-6. Rozwiązuje zadania z Eudyptula Challeng.
+5. Czytam slajdy z kursu https://bootlin.com/training/kernel/
+6a. Robię kurs Linux Kernel Programming
+	teaching.os.rwth-aachen.de/LKP
+	+
+	https://github.com/linux-kernel-labs/linux?tab=readme-ov-file
+	**********albo**********
+6b. Uczę się z ksiązki Linux Kernel Programming, 2. wydanie Billimoria
+	czytam teorię i robię zadania
+7. Rozwiązuje zadania z Eudyptula Challeng.
 	https://scottjcrouch.github.io/eudyptula.html
 
 	**********
 	Od tego momentu rozglądam się za aplikacją do Outreachy, GSoC albo LFX
 	LFX - https://mentorship.linuxfoundation.org/programs
-	GSoC - ?
-	Outreachy - ?
+	GSoC - summerofcode.withgoogle.com
+	Outreachy - outreachy.org
 	**********
-	Od tego momentu notuje wszystkie swoje commity
-	do Kernela w jendym miejscu (łatwiej potme aplikować o pracę)
-	**********
-
-7. Robię pierwsze commity do drivers/staging
+8. Robię pierwsze commity do drivers/staging
 	pomagam sobie z docs.kernel.org/driver-api
-8. Dalej pracuję nad kernelem i szukam swojej specjalizacji w nim
+9. Dalej pracuję nad kernelem i szukam swojej specjalizacji w nim
 	rozwijam coś związanego ze sprzętem którego używam
 	błędy z syzbota albo ostrzeżenia z kernel test robot
-	recenzowanie cudzych patchy na listach dystrybuyjnych
+	recenzowanie cudzych patchy na listach dyskusyjnych podsystemów
 
 	**********
 	krok 8 trwa jakieś 2-3 lata
 	w tym czacie cały czas prowadzę archiwum swojej pracy
 						(do późiejszej aplikacji)
 	**********
-9a. Jakaś firma widzi że robię dobrą robotę i chce mnie zatrudnić.
+10a. Jakaś firma widzi że robię dobrą robotę i chce mnie zatrudnić.
 	Intel, Nvidia, Canonical, SUSE, RedHat...
 	**********albo**********
-9b. Ja aplikuje na stanowisko kernel developer i dostaję w tym pracę.
-10. Pracuje sobie i jestem zadowolony :)
+10b. Ja aplikuje na stanowisko kernel developer i dostaję w tym pracę.
+11. Pracuje sobie i jestem zadowolony :)
