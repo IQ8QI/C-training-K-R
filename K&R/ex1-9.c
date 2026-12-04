@@ -1,10 +1,12 @@
 #include <stdio.h>
 
-#define IN_SPACE 0
-#define NOT_IN_SPACE 1
+#define NOT_IN_SPACE 0
+#define IN_SPACE 1
 
-// Program przespiujący znaki z wejścia na wyjście.
-// Zamienia wielokrotne znaki spacji na pojedyńczą spacją.
+/*
+ * Program writes std input intu output.
+ * It skips multiple spaces if present.
+ */
 int main(void)
 {
 	int c, state = NOT_IN_SPACE;
