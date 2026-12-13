@@ -2,6 +2,6 @@ Normalna kompilacja
 gcc -Wall -Wextra -g
 
 Gdy nie kompiluje się poprawnie:
-gcc -Wall -Wextra -g -fsanitize=address
+gcc -Wall -Wextra -g -fsanitize=address,undefined
 gdb
 valgrind
