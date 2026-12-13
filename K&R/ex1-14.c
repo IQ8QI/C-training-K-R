@@ -1,8 +1,9 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <assert.h>
 
 #define BUFFER_SIZE 200
-#define ASCII_SIZE 255
+#define ASCII_SIZE 128
 
 char *intos(void);
 int *stohist(char *s);
@@ -13,9 +14,20 @@ void printhist(int *hist);
  */
 int main(void)
 {
+	int *test_value;
+	test_value = stohist("aab");
+	assert(test_value);
+	assert(test_value[97] == 2);
+	assert(test_value[98] == 1);
+	free(test_value);
+
 	char *s = intos();
+	if(!s)
+		return -1;
 
 	int *hist = stohist(s);
+	if(!hist)
+		return -1;
 
 	printhist(hist);
 	free(s);
@@ -46,13 +58,6 @@ char *intos(void)
 		s[i] = c;
 		++i;
 	}
-	if (i >= max) {
-		++max;
-		s = realloc(s, max);
-		if (!s)
-			return NULL;
-	}
-	++i;
 	s[i] = '\0';
 	return s;
 }
