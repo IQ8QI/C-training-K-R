@@ -1,0 +1,52 @@
+=================================================================
+==13397==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x76014ede00b8 at pc 0x63d37364b957 bp 0x7ffe91c5b370 sp 0x7ffe91c5b368
+WRITE of size 1 at 0x76014ede00b8 thread T0
+    #0 0x63d37364b956 in rtrim ex1-18.c:63
+    #1 0x63d37364b2f9 in main ex1-18.c:36
+    #2 0x79414fe2b284 in __libc_start_call_main (/nix/store/pagq7gjgxqbi09g0091x2cxwq2kwxyx8-glibc-2.42-103/lib/libc.so.6+0x2b284) (BuildId: f625956bffe1ccd05812ec0c6c7ce167558cf0be)
+    #3 0x79414fe2b337 in __libc_start_main@GLIBC_2.2.5 (/nix/store/pagq7gjgxqbi09g0091x2cxwq2kwxyx8-glibc-2.42-103/lib/libc.so.6+0x2b337) (BuildId: f625956bffe1ccd05812ec0c6c7ce167558cf0be)
+    #4 0x63d37364b154 in _start (/home/bkonecki/Dokumenty/c/K&R/a.out+0x2154)
+
+0x76014ede00b8 is located 0 bytes after 120-byte region [0x76014ede0040,0x76014ede00b8)
+allocated by thread T0 here:
+    #0 0x794150b21c0b in malloc (/nix/store/zsxcf54ml6jr2wjqh29a30lh46h166wi-gcc-15.3.0-lib/lib/libasan.so.8+0x121c0b)
+    #1 0x79414fe86d9c in getdelim (/nix/store/pagq7gjgxqbi09g0091x2cxwq2kwxyx8-glibc-2.42-103/lib/libc.so.6+0x86d9c) (BuildId: f625956bffe1ccd05812ec0c6c7ce167558cf0be)
+    #2 0x794150aab21d in getline.part.0 (/nix/store/zsxcf54ml6jr2wjqh29a30lh46h166wi-gcc-15.3.0-lib/lib/libasan.so.8+0xab21d)
+    #3 0x63d37364b406 in main ex1-18.c:35
+    #4 0x79414fe2b284 in __libc_start_call_main (/nix/store/pagq7gjgxqbi09g0091x2cxwq2kwxyx8-glibc-2.42-103/lib/libc.so.6+0x2b284) (BuildId: f625956bffe1ccd05812ec0c6c7ce167558cf0be)
+    #5 0x79414fe2b337 in __libc_start_main@GLIBC_2.2.5 (/nix/store/pagq7gjgxqbi09g0091x2cxwq2kwxyx8-glibc-2.42-103/lib/libc.so.6+0x2b337) (BuildId: f625956bffe1ccd05812ec0c6c7ce167558cf0be)
+    #6 0x63d37364b154 in _start (/home/bkonecki/Dokumenty/c/K&R/a.out+0x2154)
+
+SUMMARY: AddressSanitizer: heap-buffer-overflow ex1-18.c:63 in rtrim
+Shadow bytes around the buggy address:
+  0x76014eddfe00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x76014eddfe80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x76014eddff00: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x76014eddff80: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x76014ede0000: fa fa fa fa fa fa fa fa 00 00 00 00 00 00 00 00
+=>0x76014ede0080: 00 00 00 00 00 00 00[fa]fa fa fa fa fa fa fa fa
+  0x76014ede0100: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x76014ede0180: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x76014ede0200: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x76014ede0280: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x76014ede0300: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==13397==ABORTING
