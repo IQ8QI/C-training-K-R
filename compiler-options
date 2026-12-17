@@ -2,6 +2,15 @@ Normalna kompilacja
 gcc -Wall -Wextra -g
 
 Gdy nie kompiluje się poprawnie:
-gcc -Wall -Wextra -g -fsanitize=address,undefined
+gcc -Wall -Wextra -g -fsanitize=address,undefined -pedantic
 gdb
 valgrind
+
+Jak wysłać 200 znaków 'a' do programu?
+head -c 200 /dev/zero | tr '\0' a | ./a.out
+
+Jak wysłać do programu ciągi liter 'a' o długościach od 1 do 300
+for n in $(seq 1 300); do
+	head -c $n /dev/zero | tr '\0' a | ./a.out > /dev/null 2>err.txt \
+		|| { echo "FAIL n=$n"; break; }
+done
